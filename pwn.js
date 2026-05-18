@@ -1,1 +1,1 @@
-alert(document.domain)
+alert("Eleven11")
